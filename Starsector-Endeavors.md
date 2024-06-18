@@ -1,4 +1,4 @@
-# Personal notes on Starsector modding.
+# Personal notes on Starsector modding
 
 ## Files
 ### Hullmods
